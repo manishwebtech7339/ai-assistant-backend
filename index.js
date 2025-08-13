@@ -1,5 +1,6 @@
-import server from "./src/app.js"
-
+import { server } from "./src/app.js"
+import Dotenv from "dotenv"
+Dotenv.config()
 function runApplication() {
     console.log(process.env.OPENAI_API_KEY, 'process.env.OPENAI_API_KEY');
     // Start application

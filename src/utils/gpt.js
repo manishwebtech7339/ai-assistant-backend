@@ -1,5 +1,7 @@
 import OpenAI from "openai"
-const openai = new OpenAI({ apiKey: "" });
+import Dotenv from "dotenv"
+Dotenv.config()
+const openai = new OpenAI({ apiKey: process.env.OPEN_AI_KEY });
 export const streamGPT = async (messages, onChunk) => {
     const stream = await openai.chat.completions.create({
         model: "gpt-4o-mini",

@@ -1,9 +1,10 @@
 import OpenAI from "openai";
 import fs from "fs";
 import tmp from "tmp";
-
+import Dotenv from "dotenv"
+Dotenv.config()
 const openai = new OpenAI({
-    apiKey: "",
+    apiKey: process.env.OPEN_AI_KEY,
 });
 
 /**
